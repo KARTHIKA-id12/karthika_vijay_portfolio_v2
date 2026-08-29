@@ -14,7 +14,7 @@ export const personalInfo = {
 export const stats = [
   { value: "400+", label: "LeetCode Problems", icon: "Code" },
   { value: "1000+", label: "CodeChef Problems", icon: "Trophy" },
-  { value: "100+", label: "Day Streak", icon: "Flame" },
+  { value: "200+", label: "Day Streak", icon: "Flame" },
   { value: "2", label: "Internships", icon: "Briefcase" },
   { value: "2x", label: "Academic Topper", icon: "Star" },
 ];
