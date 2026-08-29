@@ -139,7 +139,7 @@ export default function ProjectBook({ projects }) {
             </div>
 
             {/* Right page — flipping visual */}
-            <div className="relative bg-[#fffdf8] min-h-[280px] sm:min-h-[380px] overflow-hidden" style={{ perspective: 1800 }}>
+            <div className="relative bg-[#fffdf8] min-h-[350px] sm:min-h-[500px] lg:min-h-[600px] overflow-hidden" style={{ perspective: 1800 }}>
               <AnimatePresence mode="wait" custom={direction} initial={false}>
                 <motion.div
                   key={current.id}
