@@ -203,7 +203,7 @@ export const codingProfiles = [
     icon: "Code2",
     gradient: "from-amber-500 to-orange-600",
     glow: "shadow-amber-500/30",
-    desc: "400+ problems solved • 100+ day streak",
+    desc: "400+ problems solved • 200+ day streak",
   },
   {
     name: "CodeChef",
