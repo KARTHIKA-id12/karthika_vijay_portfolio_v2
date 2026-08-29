@@ -145,7 +145,7 @@ export const achievements = [
   { icon: "Medal", title: "CodeChef Certificates", desc: "5 Certificates Earned", color: "from-cyan-400 to-blue-500" },
   { icon: "Zap", title: "400+ Problems", desc: "LeetCode Solved", color: "from-violet-400 to-purple-500" },
   { icon: "TrendingUp", title: "1000+ Problems", desc: "CodeChef Solved", color: "from-emerald-400 to-teal-500" },
-  { icon: "Flame", title: "100+ Day Streak", desc: "LeetCode Streak", color: "from-rose-400 to-pink-500" },
+  { icon: "Flame", title: "200+ Day Streak", desc: "LeetCode Streak", color: "from-rose-400 to-pink-500" },
 ];
 
 export const certifications = [
